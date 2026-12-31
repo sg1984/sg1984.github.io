@@ -1,0 +1,11 @@
+<!-- Language switcher (EN main at /, PT at /pt/), below the tagline -->
+{%- assign en_href = page.url -%}
+{%- assign pt_href = page.url | prepend: '/pt' -%}
+{%- if page.no_translation -%}
+  {%- if site.lang == 'en' %}{% assign pt_href = '/pt/' %}{% else %}{% assign en_href = '/' %}{% endif -%}
+{%- endif -%}
+<nav class="lang-switcher d-flex align-items-center gap-1 mt-5" aria-label="Language / Idioma" style="font-size: 1.05rem; white-space: nowrap">
+  <a href="{{ en_href }}" hreflang="en" aria-label="English"{% if site.lang == 'en' %} style="font-weight: 700; text-decoration: underline"{% endif %}>EN</a>
+  <span aria-hidden="true">|</span>
+  <a href="{{ pt_href }}" hreflang="pt-BR" aria-label="Português"{% unless site.lang == 'en' %} style="font-weight: 700; text-decoration: underline"{% endunless %}>PT</a>
+</nav>

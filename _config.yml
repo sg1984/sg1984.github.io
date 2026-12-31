@@ -1,21 +1,98 @@
-# Site settings
+# Sandro Gallina — personal blog (Chirpy theme). English is the main
+# language at /, Portuguese lives at /pt/ (see _config_pt.yml).
+theme: jekyll-theme-chirpy
+
+lang: en
+collections_dir: en
+timezone: America/Sao_Paulo
+
 title: Sandro Gallina
-description: It is just a page about me, nothing more...
-# baseurl: "/particle" # the subpath of your site, e.g. /blog
-url: "http://sandrogallina.com" 
+tagline: Developer. Questionable taste in almost everything (except in love matters).
+description: >-
+  Sandro Gallina's personal blog: what I listened to, watched, read and liked,
+  and whatever else shows up along the way.
 
-# User settings
-username: Sandro Gallina
-user_description: Just a designer that started to work with web stuff...
-user_title: Web Developer
-email: sandro_gallina@hotmail.com
-twitter_username: menphys
-github_username:  sg1984
-linkedin_username:  sandro-gallina
-facebook_username:  sandro.gallina.9
+url: "https://sandrogallina.com"
+baseurl: ""
 
-# Google-analytics
-#google-analytics:
-#  id: ""
+github:
+  username: sg1984
 
-exclude: ['package.json', 'src' , 'node_modules']
+social:
+  name: Sandro Gallina
+  email: sandrogallina1984@gmail.com
+  links:
+    - https://github.com/sg1984
+    - https://www.linkedin.com/in/sandro-gallina
+
+avatar: https://github.com/sg1984.png
+
+toc: true
+
+pwa:
+  enabled: true
+  cache:
+    enabled: true
+    deny_paths:
+      - /pt
+
+paginate: 10
+
+kramdown:
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+      start_line: 1
+
+collections:
+  tabs:
+    output: true
+    sort_by: order
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      comments: false
+      toc: true
+      permalink: /posts/:title/
+  - scope:
+      path: _drafts
+    values:
+      comments: false
+  - scope:
+      path: ""
+      type: tabs
+    values:
+      layout: page
+      permalink: /:title/
+
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts:
+    category: category
+    tag: tag
+  permalinks:
+    tag: /tags/:name/
+    category: /categories/:name/
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE.txt
+  - package.json
+  - yarn.lock
+  - gulpfile.js
+  - node_modules
+  - vendor
+  - pt
+  - _config_pt.yml

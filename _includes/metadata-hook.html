@@ -1,0 +1,6 @@
+<!-- hreflang pair for the bilingual (EN / PT) dual build -->
+{%- unless page.no_translation %}
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" hreflang="pt-BR" href="{{ site.url }}/pt{{ page.url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url }}">
+{%- endunless -%}
