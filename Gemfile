@@ -2,11 +2,15 @@
 
 source "https://rubygems.org"
 
-# gem "rails"
+gem "jekyll", "~> 4.3", "~> 4.3", "~> 4.3", "~> 4.3", "~> 4.3", "~> 4.3", "~> 4.3"
+gem "jekyll-theme-chirpy", "~> 7.6"
 
-gem 'nokogiri'
-gem 'rack', '~> 2.2.23'
-gem 'rspec'
-gem "jekyll"
+group :jekyll_plugins do
+  gem "jekyll-archives"
+  gem "jekyll-include-cache"
+  gem "jekyll-paginate"
+  gem "jekyll-seo-tag"
+  gem "jekyll-sitemap"
+end
 
 gem "webrick", "~> 1.8"

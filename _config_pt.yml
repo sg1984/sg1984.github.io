@@ -1,0 +1,34 @@
+# Edição em português — sobreposta ao _config.yml:
+#   bundle exec jekyll build --config _config.yml,_config_pt.yml --destination _site/pt
+# EN (idioma principal) na raiz /, PT em /pt/. Mesmo nome de arquivo em
+# en/_posts/ e pt/_posts/ pareia um post com sua tradução; post num idioma só
+# leva `no_translation: true` no front matter e o seletor vai pra home.
+
+lang: pt-BR
+baseurl: "/pt"
+collections_dir: pt
+
+tagline: Dev. Gosto duvidoso em todo o resto (menos no amor).
+description: >-
+  Blog pessoal do Sandro Gallina: o que ouvi, assisti, li e gostei,
+  e o que mais aparecer no caminho.
+
+pwa:
+  enabled: false
+
+# O Jekyll substitui a lista de exclude inteira entre configs, então repete.
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE.txt
+  - package.json
+  - yarn.lock
+  - gulpfile.js
+  - node_modules
+  - vendor
+  - CNAME
+  - en
+  - _config_pt.yml
